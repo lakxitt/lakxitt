@@ -20,7 +20,7 @@
 
 ---
 
-# 💻 About Me
+<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 35> ***About me***
 
 ```bash
 > whoami
@@ -72,11 +72,14 @@ But they will.”👨🏻‍💻
 
 
 
-<br></br>
-
-
-
-
+<table align="center">
+    <tr>
+        <td width="300px" align="center">
+            <img width="300px" alt="Skull"
+                 src="https://media.tenor.com/XP4tw9P1yFoAAAAM/dedsec.gif"/>
+        </td>
+    </tr>
+</table>
 # 🌐 Connect With Me
 
 <div align="center">
