@@ -80,7 +80,8 @@ But they will.”👨🏻‍💻
         </td>
     </tr>
 </table>
-# 🌐 Connect With Me
+
+## 🌐 Connect With Me
 
 <div align="center">
 
